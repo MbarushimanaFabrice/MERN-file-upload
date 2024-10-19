@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node backend.js"
+    "start": "node init && node backend.js"
   },
   "author": "",
   "license": "ISC",
